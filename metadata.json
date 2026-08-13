@@ -1,0 +1,6 @@
+{
+  "name": "XYZ Jewellery",
+  "description": "Digital showcase and brand presence website for XYZ luxury jewellery boutique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
